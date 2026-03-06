@@ -81,3 +81,8 @@ See: [docs/runbooks/](docs/runbooks/)
 - Monitor remote hosts and services beyond localhost
 - Enable TLS and authentication hardening across endpoints
 - Add Prometheus recording rules for faster dashboards and cleaner alerts
+## Screenshots
+![Grafana Overview](docs/screenshots/grafana-overview.png)
+![Prometheus Targets](docs/screenshots/prometheus-targets.png)
+![Prometheus Alerts](docs/screenshots/prometheus-alerts-firing.png)
+![Alertmanager](docs/screenshots/alertmanager-targets-firing.png)
