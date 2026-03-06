@@ -2,6 +2,29 @@
 
 This repository is a hands-on monitoring lab for core infrastructure observability. It demonstrates how to collect host and probe metrics, visualize service health, and route alerts using a production-style open-source stack. The goal is to show practical monitoring fundamentals that transfer directly to real environments.
 
+## Skills demonstrated
+
+- Multi-service environment orchestration with Docker Compose
+- Prometheus scrape configuration and alert rule design for host and service health
+- Blackbox probing for ICMP, TCP connect, and HTTP 2xx checks
+- Alertmanager routing and grouping with webhook-based notification flow
+- Grafana provisioning with datasource and dashboards-as-code
+- Runbooks and an incident demo that validates alert firing and recovery
+
+## Architecture (at a glance)
+
+```text
+[Targets]
+   |
+   +--> [node_exporter] -----\
+   +--> [blackbox_exporter] --+--> [Prometheus] --> [Alertmanager]
+                               \
+                                +--> [Grafana Dashboards]
+```
+
+Metrics and probe results flow into Prometheus for querying and alert evaluation, then branch to Alertmanager for notification routing and Grafana for visualization.
+
+See full architecture: [docs/architecture.md](docs/architecture.md)
 ## Tech Stack
 
 - Prometheus
