@@ -12,10 +12,11 @@ This repository is a hands-on monitoring lab for core infrastructure observabili
 
 ## Quickstart
 
-```bash
-git clone https://github.com/<your-org>/network-monitoring-lab.git
+```powershell
+git clone https://github.com/NicoTamborello/network-monitoring-lab.git
 cd network-monitoring-lab
 docker compose up -d
+docker compose ps
 ```
 
 ## URLs
